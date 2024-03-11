@@ -6,6 +6,7 @@ L'univers de la réalité virtuelle a toujours été un sujet d'intérêt pour m
 
 ## Sanjy 
 
+Pour ma part je suis un petit consommateur de réalité virtuelle, durant ma jeunesse j'avais un casque VR avec lequel je regardais des vidéos et simulation de parc d'attraction. A la découverte de cette technologie je suis parti faire une vrai simulation sous forme de jeu au TGS (Toulouse Game Shows). Ce n'est que seulement depuis cette année que mon intêret pour les jeux et le monde de la réalité virtuelle a refait surface, en commençant l'apprentissage de création de jeu avec Unity, je ne suis qu'un novice mais j'aime le fait d'exprimer ma créativité en apprenant de nouvelle chose.
 
 
 # Contributions Jusqu'à la Version Alpha
