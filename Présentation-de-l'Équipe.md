@@ -16,3 +16,11 @@ Dans ce projet jusqu'à la version alpha, on a surtout travaillé sur le menu du
 # Contributions Futures Post-Alpha
 
 Pour la suite du projet Cosmic Chase VR, dès la version alpha jusqu'à la fin, on va peaufiner ce qu'on a déjà créé. On prévoit d'améliorer les détails de l'environnement pour le rendre encore plus immersif dans le thème spatial. On va aussi intégrer des sons et des musiques pour que l'expérience soit complète. De plus, l'ajout d'un ou deux personnages va donner plus de vie à notre jeu. Enfin, on compte rendre le jeu plus interactif et facile à utiliser.
+
+# Contributions Jusqu'à la Version Bêta
+
+Depuis le début du projet et jusqu'à la version bêta, nous avons réalisé d'importants progrès dans le développement de Cosmic Chase VR. Le menu du jeu a été enrichi et optimisé, offrant désormais une interface utilisateur intuitive avec des options de personnalisation du son et un accès facile aux instructions du jeu. L'environnement du jeu a également été développé pour créer un cadre visuellement captivant, correspondant parfaitement à l'ambiance spatiale souhaitée. Nous avons réussi à implémenter toutes les fonctionnalités de base, mais nous devons encore perfectionner la gestion des collisions et ajouter une fonctionnalité pour redémarrer le jeu après la fin d'une partie. 
+
+# Contributions Futures Post-Bêta
+
+Après la version bêta, notre objectif principal sera de peaufiner le jeu pour une sortie finale impeccable. Nous finaliserons la gestion des collisions pour assurer une interaction fluide et sans faille avec les divers obstacles de l'espace. L'ajout de la fonctionnalité de redémarrage du jeu est également prévu pour permettre aux joueurs de recommencer facilement et de tenter de battre leur meilleur score. De plus, nous envisageons d'enrichir l'environnement avec des détails supplémentaires pour le rendre encore plus immersif et d'intégrer des effets sonores et musicaux améliorés pour compléter l'ambiance spatiale. 
