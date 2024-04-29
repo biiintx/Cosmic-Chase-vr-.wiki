@@ -26,14 +26,14 @@ Votre objectif ? Survivre le plus longtemps possible. À chaque partie, tentez d
 
 ## Caractéristique : 
 
-Mécaniques de Déplacement en VR 
-Environnement Immersif en Réalité Virtuelle
-Système de Collision 
-Optimisation pour la Réalité Virtuelle
+* Mécaniques de Déplacement en VR 
+* Environnement Immersif en Réalité Virtuelle
+* Système de Collision 
+* Optimisation pour la Réalité Virtuelle
 
 ## Fonctionnalité Technique
 
-Graphismes et Effets Visuels
-Interaction et Contrôle
-Développement et Outils
-Audio
+* Graphismes et Effets Visuels
+* Interaction et Contrôle
+* Développement et Outils
+* Audio immersive
